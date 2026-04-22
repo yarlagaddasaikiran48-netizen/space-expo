@@ -1,0 +1,9 @@
+:root {
+    --color-green: #47da84;
+    --color-orange: #f8a01c;
+    --color-red: #fb5252;
+    --font-size: 14px;
+    --font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Open Sans', system-ui, sans-serif;
+    --text-color-primary: #d2e1e8;
+    --text-color-secondary: #83959b;
+}
